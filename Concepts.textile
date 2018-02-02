@@ -1,3 +1,7 @@
 1. Gradient Descent 
 Gradient Descent is a very generic optimization algorithm capable of finding optimal solutions to a wide range of problems. The general idea of Gradient Descent is to tweak parameters iteratively in order to minimize a cost function.
 !https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_0402.png!
+
+2. Learning rate 
+An important parameter in Gradient Descent is the size of the steps, determined by the learning rate hyperparameter. If the learning rate is too small, then the algorithm will have to go through many iterations to converge, which will take a long time 
+!https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_0403.png!
