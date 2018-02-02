@@ -15,3 +15,6 @@ An important parameter in Gradient Descent is the size of the steps, determined 
 4. cost function for linear regression is convex function. 
 Mean Squqre Error is the cost function of linear regression. And this function is convex function. 
 Fortunately, the MSE cost function for a Linear Regression model happens to be a convex function, which means that if you pick any two points on the curve, the line segment joining them never crosses the curve. This implies that there are no local minima, just one global minimum. It is also a continuous function with a slope that never changes abruptly.4 These two facts have a great consequence: Gradient Descent is guaranteed to approach arbitrarily close the global minimum (if you wait long enough and if the learning rate is not too high).
+
+5. Important warning for Gradient Descent 
+When using Gradient Descent, you should ensure that all features have a similar scale (e.g., using Scikit-Learn’s StandardScaler class), or else it will take much longer to converge.
