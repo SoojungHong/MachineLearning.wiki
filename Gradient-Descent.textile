@@ -9,4 +9,5 @@ An important parameter in Gradient Descent is the size of the steps, determined 
 !https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_0403.png!
 
 3. Gradient Descent Pitfalls 
+
 !https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_0405.png!
