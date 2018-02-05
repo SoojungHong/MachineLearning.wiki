@@ -25,3 +25,9 @@ To implement Gradient Descent, you need to compute the gradient of the cost func
 
 partial derivative of cost function : 
 !https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/eq_20.png!
+
+7. Batch Gradient Descent : 
+Instead of computing these partial derivatives individually, you can use Equation 4-6 to compute them all in one go. The gradient vector, noted ∇θMSE(θ), contains all the partial derivatives of the cost function (one for each model parameter).
+
+Gradient vector of cost function : 
+!https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/eq_21.png!
