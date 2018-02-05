@@ -18,3 +18,10 @@ Fortunately, the MSE cost function for a Linear Regression model happens to be a
 
 5. Important warning for Gradient Descent 
 When using Gradient Descent, you should ensure that all features have a similar scale (e.g., using Scikit-Learn’s StandardScaler class), or else it will take much longer to converge.
+
+
+6. Partial derivative of the cost function 
+To implement Gradient Descent, you need to compute the gradient of the cost function with regards to each model parameter θj. In other words, you need to calculate how much the cost function will change if you change θj just a little bit. This is called a partial derivative. It is like asking “what is the slope of the mountain under my feet if I face east?” and then asking the same question facing north (and so on for all other dimensions, if you can imagine a universe with more than three dimensions).
+
+partial derivative of cost function : 
+!https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/eq_20.png!
