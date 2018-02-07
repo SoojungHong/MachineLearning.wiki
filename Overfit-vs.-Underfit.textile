@@ -1,0 +1,6 @@
+Question : How can you tell that your model is overfitting or underfitting the data?
+
+Answer : 
+You used cross-validation to get an estimate of a model’s generalization performance. If a model performs well on the training data but generalizes poorly according to the cross-validation metrics, then your model is overfitting. If it performs poorly on both, then it is underfitting. This is one way to tell when a model is too simple or too complex.
+
+Another way is checking the learning curve. These are plots of the model’s performance on the training set and the validation set as a function of the training set size (or the training iteration).
