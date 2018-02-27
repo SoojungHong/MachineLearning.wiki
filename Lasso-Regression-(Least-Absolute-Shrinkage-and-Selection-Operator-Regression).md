@@ -1,0 +1,3 @@
+Least Absolute Shrinkage and Selection Operator Regression (simply called Lasso Regression) is another regularized version of Linear Regression: just like Ridge Regression, it adds a regularization term to the cost function, but it uses the ℓ1 norm of the weight vector instead of half the square of the ℓ2 norm
+
+![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/eq_29.png)
