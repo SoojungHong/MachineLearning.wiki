@@ -1,3 +1,5 @@
+(Very good reference : http://www.chioka.in/differences-between-l1-and-l2-as-loss-function-and-regularization/) 
+
 [1]
 Root Mean Square Error (RMSE) 
 ![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/eq_2.png)
