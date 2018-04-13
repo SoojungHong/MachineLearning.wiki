@@ -4,3 +4,4 @@ For example, Figure below shows a simple linearly separable dataset: on the left
 ![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_0607.png)
 
 More generally, the main issue with Decision Trees is that they are very sensitive to small variations in the training data.
+Random Forests can limit this instability by averaging predictions over many trees, as we will see in the next chapter.
