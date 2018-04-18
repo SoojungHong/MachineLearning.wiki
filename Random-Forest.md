@@ -1,9 +1,9 @@
-**[ Definition ] **
+**[ Definition ]**
 Gathering answers from multiple model and aggregate to an answer. This is called the wisdom of the crowd. Similarly, if you aggregate the predictions of a group of predictors (such as classifiers or regressors), you will often get better predictions than with the best individual predictor. A group of predictors is called an ensemble; thus, this technique is called Ensemble Learning, and an Ensemble Learning algorithm is called an Ensemble method.
 
 In real project, you will often use Ensemble methods near the end of a project, once you have already built a few good predictors, to combine them into an even better predictor. 
 
-**[Methods] **
+**[Methods]**
 Popular methods for ensemble is bagging, boosting, stacking 
 A very simple way to create an even better classifier is to aggregate the predictions of each classifier and predict the class that gets the most votes. This majority-vote classifier is called a hard voting classifier.
 
