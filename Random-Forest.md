@@ -18,4 +18,4 @@ In other words, both bagging and pasting allow training instances to be sampled 
 ![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_0704.png)
 
 **[Advantage to use Random Forest]**
-Random Forests are very handy to get a quick understanding of what features actually matter, in particular if you need to perform feature selection.
+Random Forests are very handy to get a quick understanding of what features actually matter, in particular if you need to perform feature selection. Random Forest classifier can measure the feature importance by using variable 'feature_importance_'. 
