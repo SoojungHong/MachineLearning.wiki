@@ -16,3 +16,6 @@ One way to get a diverse set of classifiers is to use very different training al
 In other words, both bagging and pasting allow training instances to be sampled several times across multiple predictors, but only bagging allows training instances to be sampled several times for the same predictor. This sampling and training process is represented in Figure below. 
 
 ![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_0704.png)
+
+**[Advantage to use Random Forest]**
+Random Forests are very handy to get a quick understanding of what features actually matter, in particular if you need to perform feature selection.
