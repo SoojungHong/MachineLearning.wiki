@@ -19,3 +19,11 @@ In other words, both bagging and pasting allow training instances to be sampled 
 
 **[Advantage to use Random Forest]**
 Random Forests are very handy to get a quick understanding of what features actually matter, in particular if you need to perform feature selection. Random Forest classifier can measure the feature importance by using variable 'feature_importance_'. 
+
+**[Boosting]**
+Boosting (originally called hypothesis boosting) refers to any Ensemble method that can combine several weak learners into a strong learner. The general idea of most boosting methods is to train predictors sequentially, each trying to correct its predecessor. There are many boosting methods available, but by far the most popular are AdaBoost13 (short for Adaptive Boosting) and Gradient Boosting. 
+
+**[AdaBoost]**
+One way for a new predictor to correct its predecessor is to pay a bit more attention to the training instances that the predecessor underfitted. This results in new predictors focusing more and more on the hard cases. This is the technique used by AdaBoost.
+One way for a new predictor to correct its predecessor is to pay a bit more attention to the training instances that the predecessor underfitted. This results in new predictors focusing more and more on the hard cases. This is the technique used by AdaBoost.
+![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_0707.png)
