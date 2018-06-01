@@ -12,7 +12,9 @@ matrix (e.g. document-term matrix) into a set of smaller
 matrices. 
 For text data, we can interpret these as a topic model.
 e.g. **Non-negative Matrix Factorisation (NMF)** (Lee & Seung, 1999)
-http://derekgreene.com/slides/topic-modelling-with-scikitlearn.pdf
+
 Input : Document-Term matrix (n * m) 
 Output : two matrix, one is document-topic matrix (n * k) and one is topic-terms matrix (k * m) 
 
+
+Reference : http://derekgreene.com/slides/topic-modelling-with-scikitlearn.pdf
