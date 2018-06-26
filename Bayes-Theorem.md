@@ -9,6 +9,7 @@ describes the probability of an event, based on prior knowledge of conditions th
 ### Example
 
 Event A: The message is spam.
+
 Test X: The message contains certain words (X)
 
 ![](https://betterexplained.com/wp-content/plugins/wp-latexrender/pictures/da59f0597e5b97578af81ba86fe6dc3e.png)
