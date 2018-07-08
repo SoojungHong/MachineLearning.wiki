@@ -24,3 +24,8 @@ precision is typically used along with another metric named recall, also called 
 It is often convenient to combine precision and recall into a single metric called the F1 score, in particular if you need a simple way to compare two classifiers. The F1 score is the harmonic mean of precision and recall (Equation 3-3). Whereas the regular mean treats all values equally, the harmonic mean gives much more weight to low values. As a result, the classifier will only get a high F1 score if both recall and precision are high.
 
 ![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/eq_10.png)
+
+
+### Precision Recall Curve 
+
+![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_0304.png)
