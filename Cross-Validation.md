@@ -6,5 +6,7 @@ In k-fold cross-validation, the original sample is randomly partitioned into k e
 ### Example 
 
 from sklearn.model_selection import cross_val_score
+
 cross_val_score(sgd_clf, X_train, y_train_5, cv=3, scoring="accuracy")
+
 array([ 0.9502 ,  0.96565,  0.96495])
