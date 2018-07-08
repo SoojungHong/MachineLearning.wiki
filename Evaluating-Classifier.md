@@ -13,7 +13,7 @@ The confusion matrix gives you a lot of information, but sometimes you may prefe
 
 ![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/eq_8.png) 
 
-**Recall **
+**Recall**
 
 precision is typically used along with another metric named recall, also called sensitivity or true positive rate (TPR): this is the ratio of positive instances that are correctly detected by the classifier.
 
