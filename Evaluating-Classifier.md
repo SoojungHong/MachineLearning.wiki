@@ -33,4 +33,4 @@ Precision and recall versus the decision threshold
 ![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_0304.png)
 
  you can simply select the threshold value that gives you the best precision/recall tradeoff for your task. Another way to select a good precision/recall tradeoff is to plot precision directly against recall, as shown in 
-https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_0305.png
+![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_0305.png)
