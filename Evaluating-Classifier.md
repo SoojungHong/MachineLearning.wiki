@@ -18,3 +18,9 @@ The confusion matrix gives you a lot of information, but sometimes you may prefe
 precision is typically used along with another metric named recall, also called sensitivity or true positive rate (TPR): this is the ratio of positive instances that are correctly detected by the classifier.
 
 ![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/eq_9.png)
+
+### F1 score (Harmonic Mean) 
+
+It is often convenient to combine precision and recall into a single metric called the F1 score, in particular if you need a simple way to compare two classifiers. The F1 score is the harmonic mean of precision and recall (Equation 3-3). Whereas the regular mean treats all values equally, the harmonic mean gives much more weight to low values. As a result, the classifier will only get a high F1 score if both recall and precision are high.
+
+![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/eq_10.png)
