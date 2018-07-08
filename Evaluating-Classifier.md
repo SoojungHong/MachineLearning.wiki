@@ -26,6 +26,7 @@ It is often convenient to combine precision and recall into a single metric call
 ![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/eq_10.png)
 
 
-### Precision Recall Curve 
+
+### Precision Recall Curve (Precision Recall trade-off) 
 
 ![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_0304.png)
