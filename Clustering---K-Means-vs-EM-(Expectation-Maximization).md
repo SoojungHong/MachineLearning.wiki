@@ -22,6 +22,21 @@ Method:
     until no change.
 
 
+### EM-algorithm
+EM clustering
+
+The concept of the EM algorithm stems from the Gaussian mixture model (GMM). The GMM method is one way to improve the density of a given set of sample data modeled as a function of the probability density of a single-density estimation method with multiple Gaussian probability density function to model the distribution of the data. In general, to obtain the estimated parameters of each Gaussian blend component if given a sample data set of the log-likelihood of the data, the maximum is determined by the EM algorithm to estimate the optimal model. Principally, the EM clustering method uses the following algorithm:
+
+Input: Cluster number k, a database, stopping tolerance.
+
+Output: A set of k-clusters with weight that maximize log-likelihood function.
+
+    Expectation step: For each database record x, compute the membership probability of x in each cluster h = 1,…, k.
+    Maximization step: Update mixture model parameter (probability weight).
+    Stopping criteria: If stopping criteria are satisfied stop, else set j = j +1 and go to (1).
+
+In the analytical methods available to achieve probability distribution parameters, in all probability the value of the variable is given. The iterative EM algorithm uses a random variable and, eventually, is a general method to find the optimal parameters of the hidden distribution function from the given data, when the data are incomplete or has missing values. 
+
 
 ### How K-means and EM algorithms are different? 
 
