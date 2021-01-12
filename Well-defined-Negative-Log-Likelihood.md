@@ -17,3 +17,9 @@ NLL: -ln(0.1) = 2.3
 4. 
 Usage : classification 
 It can be used for any classification (binary classification, multi-label classification)
+
+
+Other very good reference about Likelihood, Log-Likelihood and Negative Log-Likelihood
+
+http://d2l.ai/chapter_appendix-mathematics-for-deep-learning/maximum-likelihood.html
+
